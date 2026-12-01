@@ -24,7 +24,7 @@ dependencies = [
   "rich (>=15.0.0,<16.0.0)", 
   "python-slugify (>=8.0.4,<9.0.0)", 
   "typing-extensions (>=4.12.2,<5.0.0)", 
-  "click-option-group (>=0.5.9,<0.6.0)"
+  "click-option-group (>=0.5.10,<0.6.0)"
 ]
 
 [project.urls]
